@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Reply</string>
+    <string name="navigation_drawer">Menú de navegación</string>
+    <string name="navigation_rail">Barra lateral de navegación</string>
+    <string name="navigation_bottom">Barra inferior de navegación</string>
+    <string name="navigation_back">Atrás</string>
+    <string name="details_screen">Pantalla de detalle</string>
+    <string name="tab_inbox">Recibidos</string>
+    <string name="tab_sent">Enviados</string>
+    <string name="tab_drafts">Borradores</string>
+    <string name="tab_spam">Spam</string>
+    <string name="logo">Logotipo</string>
+
+    <string name="profile">Perfil</string>
+    <string name="reply">Responder</string>
+    <string name="reply_all">Responder a todos</string>
+    <string name="reply_prefix">Re: </string>
+    <string name="continue_composing">Continuar redactando</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="move_to_inbox">Mover a Recibidos</string>
+    <string name="moved_to_inbox">Correo movido a Recibidos</string>
+
+    <!-- Favoritos y leído / no leído -->
+    <string name="star">Marcar como favorito</string>
+    <string name="unstar">Quitar de favoritos</string>
+    <string name="mark_as_read">Marcar como leído</string>
+    <string name="mark_as_unread">Marcar como no leído</string>
+
+    <!-- Borrar -->
+    <string name="delete_dialog_title">¿Eliminar este correo?</string>
+    <string name="delete_dialog_message">El correo se borrará y no podrás recuperarlo.</string>
+    <string name="email_deleted">Correo eliminado</string>
+
+    <!-- Búsqueda -->
+    <string name="search_hint">Buscar en el correo</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="no_search_results">No se encontraron correos</string>
+    <string name="empty_mailbox">No hay correos en esta bandeja</string>
+    <string name="no_email_selected">Selecciona un correo para leerlo</string>
+
+    <!-- Redactar -->
+    <string name="compose">Redactar</string>
+    <string name="new_email">Correo nuevo</string>
+    <string name="edit_draft">Editar borrador</string>
+    <string name="compose_to">Para</string>
+    <string name="compose_subject">Asunto</string>
+    <string name="compose_body">Mensaje</string>
+    <string name="invalid_recipient">Escribe uno o más correos válidos, separados por comas</string>
+    <string name="send">Enviar</string>
+    <string name="save_draft">Guardar borrador</string>
+    <string name="discard">Descartar</string>
+    <string name="email_sent">Correo enviado</string>
+    <string name="draft_saved">Borrador guardado</string>
+    <string name="no_subject">(Sin asunto)</string>
+    <string name="no_recipient">(sin destinatario)</string>
+    <string name="to_recipient">Para: %1$s</string>
+    <string name="email_time_now">Justo ahora</string>
+
+    <!-- Cuenta del usuario -->
+    <string name="account_me_first_name">Yo</string>
+    <string name="account_me_last_name" />
+    <string name="account_me_email">yo@altostrat.com</string>
+
+    <!-- Contactos -->
+    <string name="account_4_first_name">Valeria</string>
+    <string name="account_4_last_name">Álvarez</string>
+    <string name="account_4_email">valealvarez@altostrat.com</string>
+
+    <string name="account_5_first_name">Ana</string>
+    <string name="account_5_last_name">Treviño</string>
+    <string name="account_5_email">anatrevino22@altostrat.com</string>
+
+    <string name="account_6_first_name">Alicia</string>
+    <string name="account_6_last_name">Contreras</string>
+    <string name="account_6_email">alicontreras@altostrat.com</string>
+
+    <string name="account_7_first_name">Alberto</string>
+    <string name="account_7_last_name">Villanueva</string>
+    <string name="account_7_email">albertovillanueva@altostrat.com</string>
+
+    <string name="account_8_first_name">Karla</string>
+    <string name="account_8_last_name">Alemán</string>
+    <string name="account_8_email">karla.aleman@altostrat.com</string>
+
+    <string name="account_9_first_name">Tienda</string>
+    <string name="account_9_last_name">Express</string>
+    <string name="account_9_email">express@altostrat.com</string>
+
+    <string name="account_10_first_name">Sandra</string>
+    <string name="account_10_last_name">Adame</string>
+    <string name="account_10_email">sandraadame@altostrat.com</string>
+
+    <string name="account_11_first_name">Tomás</string>
+    <string name="account_11_last_name">Hernández</string>
+    <string name="account_11_email">tomashdz@altostrat.com</string>
+
+    <string name="account_12_first_name">Santiago</string>
+    <string name="account_12_last_name">Olvera</string>
+    <string name="account_12_email">solvera@altostrat.com</string>
+
+    <string name="account_13_first_name">Francisco</string>
+    <string name="account_13_last_name">Hinojosa</string>
+    <string name="account_13_email">fhinojosa@altostrat.com</string>
+
+    <string name="account_14_first_name">Coordinación</string>
+    <string name="account_14_last_name">Académica</string>
+    <string name="account_14_email">coordinacion@altostrat.com</string>
+
+    <string name="account_15_first_name">Daniela</string>
+    <string name="account_15_last_name">Robles</string>
+    <string name="account_15_email">dani.robles@altostrat.com</string>
+
+    <!-- Correos de ejemplo -->
+    <string name="email_0_subject">¡Tu paquete va en camino!</string>
+    <string name="email_0_body">
+        Tu Mascarilla Facial de Pepino ya fue enviada.\n\nEstate pendiente: el paquete debe llegar
+        entre este jueves y el próximo martes. Si por alguna razón no lo recibes antes de que termine
+        la próxima semana, escríbenos y te damos los detalles de tu envío.\n\nComo siempre, gracias
+        por comprar con nosotros. ¡Esperamos que te encante nuestra Mascarilla de Pepino!
+    </string>
+    <string name="email_0_time">Hace 20 min</string>
+
+    <string name="email_1_subject">¿Brunch este fin de semana?</string>
+    <string name="email_1_body">
+        Voy a andar por tu colonia haciendo pendientes y me encantaría verte para un café este
+        sábado. Si no tienes nada planeado, ¡sería genial! Siento que no nos vemos desde hace
+        siglos.\n\nSi logramos vernos, recuérdame contarte de Karla. Pasó a la casa a saludar a los
+        niños y me contó todo sobre su viaje a Oaxaca.\n\nHablamos pronto,\nAli
+    </string>
+    <string name="email_1_time">Hace 40 min</string>
+
+    <string name="email_2_subject">Bonjour desde París</string>
+    <string name="email_2_body">
+        Aquí van unas fotos increíbles de mi viaje…
+    </string>
+    <string name="email_2_time">Hace 1 hora</string>
+
+    <string name="email_3_subject">¿Reunión de la prepa?</string>
+    <string name="email_3_body">
+        Hola a todos:\n\nEl domingo en la noche estaba en el súper… ¡y me encontré a Genie Williams!
+        Casi no la reconozco después de 20 años.\n\nResulta que está en el comité que organiza la
+        reunión de la prepa este otoño. No sé si pensaban ir, pero de verdad le vendría bien nuestra
+        ayuda para localizar a muchos excompañeros perdidos.\n\nSi pueden, vamos a hacer una
+        reunioncita en su casa el próximo sábado para llamar a todos, con la idea de que si
+        encontramos a uno, encontraremos a más…
+    </string>
+    <string name="email_3_time">Hace 2 horas</string>
+
+    <string name="email_4_subject">Viaje a Brasil</string>
+    <string name="email_4_body">
+        Pensé que podríamos revisar algunos detalles de nuestras próximas vacaciones.\n\nEstuve
+        investigando y encontré algunos lugares en el norte de Brasil que creo que deberíamos
+        visitar. Primero, el norte tiene uno de los vientos más predecibles del planeta. Me
+        encantaría meterme al mar y hacer kitesurf un par de días si vamos a estar cerca de Taíba.
+        Dicen que es hermoso y, si te animas, me encantaría ir. Fuera de eso, no he investigado
+        mucho sobre los lugares de la ruta. Supongo que podemos encontrar dónde quedarnos y qué
+        hacer sobre la marcha. Pero… sé que tú eres más de planear, así que si tienes ideas o
+        lugares en mente, ¡anotémoslos!\n\nTal vez podamos hablar por teléfono más tarde si tienes
+        un momento.
+    </string>
+    <string name="email_4_time">Hace 2 horas</string>
+
+    <string name="email_5_subject">Cambios en tu itinerario</string>
+    <string name="email_5_body" />
+    <string name="email_5_time">Hace 2 horas</string>
+
+    <string name="email_6_subject">Receta para probar</string>
+    <string name="email_6_body">
+        Pay de frambuesa: ¡deberíamos hacer este pay hoy en la noche! El relleno se prepara
+        rapidísimo.
+    </string>
+    <string name="email_6_time">Hace 2 horas</string>
+
+    <string name="email_7_subject">Entregado</string>
+    <string name="email_7_body">
+        ¡Tus tenis ya deberían estar esperándote en casa!
+    </string>
+    <string name="email_7_time">Hace 2 horas</string>
+
+    <string name="email_8_subject">¡Tu actualización en Google Play ya está publicada!</string>
+    <string name="email_8_body">
+        Tu actualización 0.1.1 ya está publicada en Play Store y disponible para que tus usuarios
+        alfa comiencen a probarla.\n\nTus testers alfa recibirán una notificación automática. Si
+        prefieres enviarles un enlace directo, entra a tu Google Play Console y sigue las
+        instrucciones para obtener un enlace de prueba alfa abierta.
+    </string>
+    <string name="email_8_time">Hace 3 horas</string>
+
+    <string name="email_9_body">
+        Hola:\n\nTe quería escribir para saber qué te pareció
+    </string>
+    <string name="email_9_time">Hace 3 horas</string>
+
+    <string name="email_10_subject">Prueba gratis una cuenta de TrailGo</string>
+    <string name="email_10_body">
+        ¿Buscas las mejores rutas de senderismo cerca de ti? Con TrailGo llegas a la naturaleza más
+        rápido de lo que tardas en preparar una torta.\n\nYa seas un excursionista experimentado o
+        solo quieras salir un rato en la tarde, hay una ruta para ti.
+    </string>
+    <string name="email_10_time">Hace 3 horas</string>
+
+    <string name="email_11_subject">Dinero gratis</string>
+    <string name="email_11_body">
+        ¡Fuiste seleccionado como ganador de nuestra última rifa! Para reclamar tu premio, haz clic
+        en el enlace.
+    </string>
+    <string name="email_11_time">Hace 3 horas</string>
+
+    <string name="email_12_subject">Recordatorio: entrega del proyecto final</string>
+    <string name="email_12_body">
+        Hola:\n\nTe recordamos que la fecha límite para entregar el proyecto final de Desarrollo de
+        Aplicaciones Móviles es el próximo viernes a las 23:59.\n\nLa entrega debe incluir el código
+        fuente en un archivo .zip y un video corto mostrando la app funcionando.\n\nSaludos,\n
+        Coordinación Académica
+    </string>
+    <string name="email_12_time">Ayer</string>
+
+    <string name="email_13_subject">¿Vamos al cine el viernes?</string>
+    <string name="email_13_body">
+        ¡Hola! Estrenan la película que queríamos ver. ¿Te late ir el viernes después de clases?
+        Podemos cenar tacos antes.\n\nAvísame para comprar los boletos,\nDani
+    </string>
+    <string name="email_13_time">Ayer</string>
+
+    <string name="email_14_subject">Dudas sobre la tarea</string>
+    <string name="email_14_body">
+        Hola, Alberto:\n\n¿Me podrías explicar cómo hiciste el ejercicio 3? No me queda claro cómo
+    </string>
+    <string name="email_14_time">Hace 2 días</string>
+
+    <string name="email_15_subject">¡Felicidades! Ganaste un celular nuevo</string>
+    <string name="email_15_body">
+        Eres el visitante número 1,000,000. Para recibir tu celular solo tienes que confirmar tus
+        datos bancarios en el siguiente enlace.
+    </string>
+    <string name="email_15_time">Hace 2 días</string>
+
+</resources>
